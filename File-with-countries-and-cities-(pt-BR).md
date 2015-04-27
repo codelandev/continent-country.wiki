@@ -7,3 +7,6 @@ Country abbreviation, name & city name https://dl.dropboxusercontent.com/s/t0vze
 
 Country abbreviation, city name and other information
 https://dl.dropboxusercontent.com/s/fu6d2cogux8kqtz/abbr_countries_cities_complete.txt
+
+JSON file with country (key) and cities (array values)
+https://dl.dropboxusercontent.com/s/u6xcsccfxftht6y/cities.json
